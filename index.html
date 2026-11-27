@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AETHERA | Avant-Garde Luxury Bags</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Ambient Glow Background -->
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo">AETHERA<span>.</span></div>
+        <nav class="nav-links">
+            <a href="#hero" class="nav-item">หน้าแรก</a>
+            <a href="#collection" class="nav-item">คอลเลกชัน</a>
+            <a href="#showcase" class="nav-item">ดีไซน์พิเศษ</a>
+        </nav>
+        <div class="nav-actions">
+            <button class="admin-open-btn" id="openAdminBtn" type="button">แอดมิน</button>
+            <button class="cart-btn magnetic" id="openCartBtn">
+                <span>ตะกร้าสินค้า</span>
+                <span class="cart-badge" id="cartCount">0</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content reveal">
+            <div class="tag-pill">✨ NEW SEASON 2026 // CYBER-LUXE</div>
+            <h1 class="hero-title">
+                SHAPE THE <br>
+                <span class="gradient-text">FUTURE</span> CARRY
+            </h1>
+            <p class="hero-desc">
+                นิยามใหม่ของกระเป๋าแฟชั่นระดับไฮเอนด์ ผสานวัสดุหนังวีแกนเกรดพรีเมียมเข้ากับรูปทรงเรขาคณิตสุดล้ำ สะท้อนตัวตนที่โดดเด่นในทุกมุมมอง
+            </p>
+            <div class="hero-actions">
+                <a href="#collection" class="btn-primary magnetic">ช้อปคอลเลกชันใหม่</a>
+                <a href="#showcase" class="btn-glass magnetic">สำรวจดีไซน์ 360°</a>
+            </div>
+        </div>
+
+        <div class="hero-visual reveal">
+            <div class="floating-card tilt-card" data-tilt>
+                <div class="card-glow"></div>
+                <img src="aura-tote-pro.jpg" alt="AURA TOTE PRO" class="hero-bag-img">
+                <div class="floating-tag tag-top">
+                    <span>LIMITED EDITION</span>
+                    <strong>NO. 001 / 500</strong>
+                </div>
+                <div class="floating-tag tag-bottom">
+                    <span>AURA TOTE PRO</span>
+                    <strong>฿8,900</strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marquee Banner -->
+    <div class="marquee-wrapper">
+        <div class="marquee-track">
+            <span>AVANT-GARDE DESIGN</span> •
+            <span>WATER-RESISTANT VEGAN LEATHER</span> •
+            <span>HANDCRAFTED PRECISION</span> •
+            <span>FREE WORLDWIDE SHIPPING</span> •
+            <span>AVANT-GARDE DESIGN</span> •
+            <span>WATER-RESISTANT VEGAN LEATHER</span> •
+            <span>HANDCRAFTED PRECISION</span> •
+            <span>FREE WORLDWIDE SHIPPING</span> •
+        </div>
+    </div>
+
+    <!-- Interactive Showcase Section -->
+    <section id="showcase" class="showcase section-padding">
+        <div class="showcase-container glass-panel reveal">
+            <div class="showcase-visual">
+                <div class="bag-stage" id="bagStage">
+                    <img id="showcaseImg" src="https://images.unsplash.com/photo-1591561954557-26941169b49e?auto=format&fit=crop&w=800&q=80" alt="Interactive Bag">
+                </div>
+            </div>
+            <div class="showcase-info">
+                <span class="sub-label">INTERACTIVE STUDIO</span>
+                <h2>ECLIPSE CROSSBODY</h2>
+                <p>ทดลองเปลี่ยนโทนสีและสัมผัสแสงเงาของกระเป๋ารุ่นซิกเนเจอร์ มาพร้อมสายสะพายโซ่ไทเทเนียมน้ำหนักเบาและช่องเก็บของอัจฉริยะ</p>
+                
+                <div class="color-selector">
+                    <span>เลือกเฉดสี: <strong id="colorName">Obsidian Noir</strong></span>
+                    <div class="color-dots">
+                        <button class="dot active" style="--c: #1a1a1a;" data-color="Obsidian Noir" data-filter="hue-rotate(0deg) saturate(1)"></button>
+                        <button class="dot" style="--c: #c0392b;" data-color="Crimson Velvet" data-filter="hue-rotate(320deg) saturate(1.8)"></button>
+                        <button class="dot" style="--c: #2980b9;" data-color="Cyber Cobalt" data-filter="hue-rotate(190deg) saturate(1.6)"></button>
+                        <button class="dot" style="--c: #8e44ad;" data-color="Neon Orchid" data-filter="hue-rotate(260deg) saturate(1.7)"></button>
+                    </div>
+                </div>
+
+                <div class="showcase-price">฿6,490</div>
+                <button class="btn-primary magnetic add-to-cart" 
+                        data-id="eclipse-01" 
+                        data-name="ECLIPSE CROSSBODY" 
+                        data-price="6490"
+                        data-img="https://images.unsplash.com/photo-1591561954557-26941169b49e?auto=format&fit=crop&w=400&q=80">
+                    เพิ่มลงตะกร้า +
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Collection Grid -->
+    <section id="collection" class="collection section-padding">
+        <div class="section-header reveal">
+            <span class="sub-label">CURATED DROPS</span>
+            <h2>คอลเลกชันยอดนิยม</h2>
+            <div class="filter-tabs">
+                <button class="filter-btn active" data-filter="all">ทั้งหมด</button>
+                <button class="filter-btn" data-filter="tote">Tote Bag</button>
+                <button class="filter-btn" data-filter="crossbody">Crossbody</button>
+                <button class="filter-btn" data-filter="mini">Mini Bag</button>
+            </div>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+            <!-- Product 1 -->
+            <div class="product-card tilt-card reveal" data-category="tote">
+                <div class="product-img-box">
+                    <span class="badge">HOT</span>
+                    <img src="aura-tote-pro.jpg" alt="Aura Tote Pro">
+                </div>
+                <div class="product-details">
+                    <span class="cat">TOTE BAG</span>
+                    <h3>AURA TOTE PRO</h3>
+                    <div class="product-bottom">
+                        <span class="price">฿8,900</span>
+                        <button class="add-icon-btn add-to-cart" 
+                                data-id="p1" data-name="AURA TOTE PRO" data-price="8900"
+                                data-img="aura-tote-pro.jpg">+</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card tilt-card reveal" data-category="crossbody">
+                <div class="product-img-box">
+                    <span class="badge new">NEW</span>
+                    <img src="https://images.unsplash.com/photo-1591561954557-26941169b49e?auto=format&fit=crop&w=600&q=80" alt="Eclipse Crossbody">
+                </div>
+                <div class="product-details">
+                    <span class="cat">CROSSBODY</span>
+                    <h3>ECLIPSE CROSSBODY</h3>
+                    <div class="product-bottom">
+                        <span class="price">฿6,490</span>
+                        <button class="add-icon-btn add-to-cart" 
+                                data-id="p2" data-name="ECLIPSE CROSSBODY" data-price="6490"
+                                data-img="https://images.unsplash.com/photo-1591561954557-26941169b49e?auto=format&fit=crop&w=400&q=80">+</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card tilt-card reveal" data-category="mini">
+                <div class="product-img-box">
+                    <img src="https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=600&q=80" alt="Nova Mini Clutch">
+                </div>
+                <div class="product-details">
+                    <span class="cat">MINI BAG</span>
+                    <h3>NOVA MINI CLUTCH</h3>
+                    <div class="product-bottom">
+                        <span class="price">฿4,590</span>
+                        <button class="add-icon-btn add-to-cart" 
+                                data-id="p3" data-name="NOVA MINI CLUTCH" data-price="4590"
+                                data-img="https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=400&q=80">+</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card tilt-card reveal" data-category="tote">
+                <div class="product-img-box">
+                    <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=600&q=80" alt="Vortex Structured Bag">
+                </div>
+                <div class="product-details">
+                    <span class="cat">TOTE BAG</span>
+                    <h3>VORTEX STRUCTURED</h3>
+                    <div class="product-bottom">
+                        <span class="price">฿9,200</span>
+                        <button class="add-icon-btn add-to-cart" 
+                                data-id="p4" data-name="VORTEX STRUCTURED" data-price="9200"
+                                data-img="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=400&q=80">+</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide-out Cart Drawer -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h3>ตะกร้าของคุณ</h3>
+            <button class="close-cart" id="closeCartBtn">✕</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p class="empty-msg">ยังไม่มีสินค้าในตะกร้า</p>
+        </div>
+        <div class="cart-footer">
+            <div class="total-row">
+                <span>ยอดรวมทั้งหมด</span>
+                <strong id="cartTotal">฿0</strong>
+            </div>
+            <button class="btn-primary full-width" id="checkoutBtn">ดำเนินการสั่งซื้อ</button>
+        </div>
+    </aside>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">เพิ่มสินค้าลงตะกร้าเรียบร้อยแล้ว ✨</div>
+
+    <!-- Admin Panel -->
+    <div class="admin-overlay" id="adminOverlay" aria-hidden="true">
+        <section class="admin-panel" role="dialog" aria-modal="true" aria-labelledby="adminTitle">
+            <div class="admin-header">
+                <div>
+                    <span class="sub-label">STORE CONTROL</span>
+                    <h2 id="adminTitle">จัดการร้านค้า</h2>
+                </div>
+                <button class="close-cart" id="closeAdminBtn" type="button" aria-label="ปิด">✕</button>
+            </div>
+            <form class="admin-login" id="adminLoginForm">
+                <label for="adminPassword">รหัสผู้ดูแล</label>
+                <div class="admin-login-row">
+                    <input id="adminPassword" name="password" type="password" inputmode="numeric" autocomplete="current-password" required>
+                    <button class="btn-primary" type="submit">เข้าสู่ระบบ</button>
+                </div>
+                <p class="admin-error" id="adminLoginError" role="alert"></p>
+            </form>
+            <div class="admin-content" id="adminContent" hidden>
+                <div class="admin-toolbar">
+                    <p>รายการสินค้า <strong id="adminProductCount">0</strong></p>
+                    <button class="admin-logout-btn" id="adminLogoutBtn" type="button">ออกจากระบบ</button>
+                </div>
+                <form id="newProductForm" class="new-product-form">
+                    <h3>เพิ่มสินค้า</h3>
+                    <div class="admin-fields">
+                        <label>ชื่อสินค้า<input name="name" required maxlength="60"></label>
+                        <label>ราคา (บาท)<input name="price" type="number" min="0" step="1" required></label>
+                        <label>หมวดหมู่<select name="category"><option value="tote">Tote Bag</option><option value="crossbody">Crossbody</option><option value="mini">Mini Bag</option></select></label>
+                        <label class="wide-field">ลิงก์รูปภาพ<input name="img" type="url" placeholder="https://..." required></label>
+                    </div>
+                    <button class="btn-primary" type="submit">เพิ่มสินค้าในร้าน</button>
+                </form>
+                <div class="admin-product-list" id="adminProductList"></div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
